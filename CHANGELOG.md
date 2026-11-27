@@ -20,3 +20,7 @@ First test build. Goal: prove the core loop (screenshot → clipboard → paste)
 - History cannot capture copies made in other apps while PicClip is in the background (platform restriction, documented).
 - On-device verification on the Realme Note RMX3930 is pending; see docs/TESTING.md.
 - Theme changes apply on next app launch.
+
+## [0.1.1] - 2026-11-27
+### Fixed
+- Install failure on Realme UI / Android 16 ("package appears to be invalid"): v0.1.0 shipped a debuggable APK, which Realme's package installer rejects. Now shipping a signed, non-debuggable release build (owner-held key, CI secrets, never committed).

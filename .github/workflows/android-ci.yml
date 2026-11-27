@@ -32,21 +32,52 @@ jobs:
       - name: Run unit tests
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 
-      - name: Build debug APK (installable test build)
+      - name: Build debug APK (CI artifact only)
         run: ./gradlew :app:assembleDebug --stacktrace
 
-      - name: Rename APK
-        if: startsWith(github.ref, 'refs/tags/')
-        run: |
-          VERSION="${GITHUB_REF_NAME#v}"
-          mkdir -p release
-          cp app/build/outputs/apk/debug/app-debug.apk "release/picclip-${VERSION}-debug.apk"
+      - name: Build unsigned release APK
+        run: ./gradlew :app:assembleRelease --stacktrace
 
-      - name: Upload APK artifact
+      - name: Sign release APK
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          PICCLIP_KEYSTORE_BASE64: ${{ secrets.PICCLIP_KEYSTORE_BASE64 }}
+          PICCLIP_KS_PASS: ${{ secrets.PICCLIP_KS_PASS }}
+          PICCLIP_KEY_ALIAS: ${{ secrets.PICCLIP_KEY_ALIAS }}
+        run: |
+          set -euo pipefail
+          VERSION="${GITHUB_REF_NAME#v}"
+          BTOOLS=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          mkdir -p release
+          echo "$PICCLIP_KEYSTORE_BASE64" | base64 -d > /tmp/picclip.jks
+          "$BTOOLS/zipalign" -p -f 4 \
+            app/build/outputs/apk/release/app-release-unsigned.apk \
+            release/picclip-${VERSION}-aligned.apk
+          "$BTOOLS/apksigner" sign \
+            --ks /tmp/picclip.jks \
+            --ks-pass "pass:$PICCLIP_KS_PASS" \
+            --ks-key-alias "$PICCLIP_KEY_ALIAS" \
+            --out "release/picclip-${VERSION}.apk" \
+            release/picclip-${VERSION}-aligned.apk
+          rm -f /tmp/picclip.jks release/picclip-${VERSION}-aligned.apk
+          "$BTOOLS/apksigner" verify --verbose "release/picclip-${VERSION}.apk"
+          "$BTOOLS/aapt" dump badging "release/picclip-${VERSION}.apk" | grep -E "package:|targetSdk" || true
+          if "$BTOOLS/aapt" dump badging "release/picclip-${VERSION}.apk" | grep -q debuggable; then
+            echo "ERROR: signed APK is still debuggable"; exit 1
+          fi
+
+      - name: Upload debug APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: picclip-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload signed release APK artifact
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v4
+        with:
+          name: picclip-release-apk
+          path: release/picclip-*.apk
 
       - name: Create GitHub release
         if: startsWith(github.ref, 'refs/tags/')
@@ -55,6 +86,6 @@ jobs:
           name: PicClip ${{ github.ref_name }}
           draft: false
           prerelease: true
-          files: release/picclip-*-debug.apk
+          files: release/picclip-*.apk
           generate_release_notes: false
           body_path: docs/RELEASE_BODY.md
