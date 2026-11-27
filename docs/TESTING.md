@@ -40,3 +40,6 @@ v0.1.1 (signed release) installed 2026-11-27. First owner test session:
 ### Known-untested in v0.1.0
 - Everything in the table above (no device was available to the build pipeline; this file will say so until the owner runs them).
 - Long-term watcher survival under Realme UI battery management.
+
+## Known overlap (owner finding, 2026-11-27 13:02)
+After PicClip was uninstalled, the owner's stock phone keyboard still suggests the latest screenshot for pasting automatically. So the core "screenshot becomes pasteable" behaviour overlaps with a built-in feature on this device (Realme/stock keyboard). PicClip's remaining value is history, search and re-copy, and working with keyboards that do not do this. Tested on one device only; other devices and keyboards not tested.

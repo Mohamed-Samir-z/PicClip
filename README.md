@@ -48,3 +48,6 @@ Copyright © 2026 Mohamed Samir. All rights reserved for now — a license will 
 
 ## المشروع بالعربي
 PicClip تطبيق أندرويد يخلي نسخ الصور زي نسخ النصوص: خد لقطة شاشة، وافتح أي تطبيق، والصق على طول. كل حاجة بتشتغل محليًا على موبايلك: مفيش إنترنت، مفيش سيرفرات، مفيش تتبع. التفاصيل التقنية موجودة في مجلد docs.
+
+## Known overlap
+On the owner's device the stock keyboard already suggests the latest screenshot for pasting, even without PicClip. PicClip adds history, search and re-copy, plus support for keyboards without this. Tested on one device only.
