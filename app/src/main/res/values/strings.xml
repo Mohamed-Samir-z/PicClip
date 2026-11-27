@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PicClip</string>
+    <string name="tile_label">Copy latest shot</string>
+
+    <string name="home_title">PicClip</string>
+    <string name="home_subtitle">Screenshot to paste, instantly.</string>
+    <string name="home_watcher_on">Screenshot detection is ON</string>
+    <string name="home_watcher_off">Screenshot detection is OFF</string>
+    <string name="home_toggle_label">Detect new screenshots</string>
+    <string name="home_auto_copy_label">Auto-copy new screenshots to clipboard</string>
+    <string name="home_copy_latest">Copy latest screenshot</string>
+    <string name="home_permission_needed">PicClip needs access to your photos to detect screenshots. Nothing ever leaves your device.</string>
+    <string name="home_grant_permission">Grant photos access</string>
+    <string name="home_notification_permission">Allow notifications so the watcher can stay alive.</string>
+    <string name="home_grant_notifications">Allow notifications</string>
+    <string name="home_partial_access_warning">You granted access to selected photos only. Screenshot detection needs full photos access.</string>
+    <string name="home_copied_toast">Copied. Paste it anywhere.</string>
+    <string name="home_no_screenshot">No screenshot found yet.</string>
+    <string name="home_battery_hint">If detection stops after a while, exclude PicClip from battery optimization in system settings.</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_help">Help</string>
+
+    <string name="history_empty">Nothing here yet. Copy something with PicClip first.</string>
+    <string name="history_recopy">Copy again</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_pin">Pin</string>
+    <string name="history_unpin">Unpin</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_type_image">Image</string>
+    <string name="history_type_text">Text</string>
+    <string name="history_type_link">Link</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_detection">Screenshot detection</string>
+    <string name="settings_auto_copy">Auto-copy to clipboard</string>
+    <string name="settings_history_limit">History size</string>
+    <string name="settings_retention">Keep items for</string>
+    <string name="settings_retention_forever">Forever</string>
+    <string name="settings_retention_7d">7 days</string>
+    <string name="settings_retention_30d">30 days</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_clear_data">Delete all PicClip data</string>
+    <string name="settings_clear_data_confirm">This deletes the whole history. Continue?</string>
+    <string name="settings_privacy_note">PicClip is local-first: no servers, no accounts, no analytics, no internet permission. Your clipboard never leaves the phone.</string>
+
+    <string name="help_title">Help and troubleshooting</string>
+    <string name="help_how_it_works_title">How it works</string>
+    <string name="help_how_it_works_body">1. Take a screenshot as usual.\n2. PicClip detects it and copies it to the clipboard.\n3. Open any app (WhatsApp, Telegram...) and long-press then Paste.\n\nDetection runs with a small ongoing notification while the toggle is on.</string>
+    <string name="help_battery_title">If detection stops</string>
+    <string name="help_battery_body">Some phones (Realme UI / ColorOS) stop background work. In system settings for PicClip: enable Auto-launch and set Battery usage to "Don\'t optimize".</string>
+    <string name="help_limits_title">Known limits</string>
+    <string name="help_limits_body">Android only lets apps read the clipboard while on screen, so PicClip records what it copies itself or what is on the clipboard while the app is open. Pasting depends on the receiving app supporting image paste.</string>
+
+    <string name="watcher_notification_title">PicClip is watching for screenshots</string>
+    <string name="watcher_notification_text">New screenshots will be ready to paste.</string>
+    <string name="copied_notification_title">Screenshot copied</string>
+    <string name="copied_notification_text">Long-press in any app and choose Paste.</string>
+</resources>

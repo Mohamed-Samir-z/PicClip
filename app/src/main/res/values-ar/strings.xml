@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PicClip</string>
+    <string name="tile_label">انسخ آخر لقطة</string>
+
+    <string name="home_title">PicClip</string>
+    <string name="home_subtitle">من لقطة الشاشة إلى اللصق فورًا.</string>
+    <string name="home_watcher_on">اكتشاف اللقطات شغال</string>
+    <string name="home_watcher_off">اكتشاف اللقطات متوقف</string>
+    <string name="home_toggle_label">اكتشاف لقطات الشاشة الجديدة</string>
+    <string name="home_auto_copy_label">نسخ اللقطة تلقائيًا إلى الحافظة</string>
+    <string name="home_copy_latest">انسخ آخر لقطة شاشة</string>
+    <string name="home_permission_needed">PicClip يحتاج إذن الوصول إلى الصور لاكتشاف لقطات الشاشة. لا يغادر أي شيء هاتفك.</string>
+    <string name="home_grant_permission">اسمح بالوصول إلى الصور</string>
+    <string name="home_notification_permission">اسمح بالإشعارات حتى تستمر المراقبة في العمل.</string>
+    <string name="home_grant_notifications">اسمح بالإشعارات</string>
+    <string name="home_partial_access_warning">سمحت بالوصول إلى صور محددة فقط. اكتشاف اللقطات يحتاج وصولًا كاملًا للصور.</string>
+    <string name="home_copied_toast">تم النسخ. الصق في أي مكان.</string>
+    <string name="home_no_screenshot">لا توجد لقطة شاشة بعد.</string>
+    <string name="home_battery_hint">لو توقف الاكتشاف بعد فترة، استثنِ PicClip من تحسين البطارية في إعدادات النظام.</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_history">السجل</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="tab_help">المساعدة</string>
+
+    <string name="history_empty">لا يوجد شيء بعد. انسخ شيئًا باستخدام PicClip أولًا.</string>
+    <string name="history_recopy">نسخ مرة أخرى</string>
+    <string name="history_delete">حذف</string>
+    <string name="history_pin">تثبيت</string>
+    <string name="history_unpin">إلغاء التثبيت</string>
+    <string name="history_clear_all">مسح الكل</string>
+    <string name="history_type_image">صورة</string>
+    <string name="history_type_text">نص</string>
+    <string name="history_type_link">رابط</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_detection">اكتشاف لقطات الشاشة</string>
+    <string name="settings_auto_copy">النسخ التلقائي إلى الحافظة</string>
+    <string name="settings_history_limit">حجم السجل</string>
+    <string name="settings_retention">الاحتفاظ بالعناصر لمدة</string>
+    <string name="settings_retention_forever">دائمًا</string>
+    <string name="settings_retention_7d">7 أيام</string>
+    <string name="settings_retention_30d">30 يومًا</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_clear_data">حذف كل بيانات PicClip</string>
+    <string name="settings_clear_data_confirm">سيحذف هذا السجل بالكامل. هل تريد المتابعة؟</string>
+    <string name="settings_privacy_note">PicClip يعمل محليًا أولًا: لا خوادم، لا حسابات، لا تحليلات، ولا إذن إنترنت. حافظتك لا تغادر الهاتف.</string>
+
+    <string name="help_title">المساعدة واستكشاف الأخطاء</string>
+    <string name="help_how_it_works_title">كيف يعمل</string>
+    <string name="help_how_it_works_body">1. خذ لقطة شاشة بالطريقة المعتادة.\n2. يكتشفها PicClip وينسخها إلى الحافظة.\n3. افتح أي تطبيق (واتساب، تليجرام...) واضغط مطولًا ثم اختر لصق.\n\nتعمل المراقبة مع إشعار دائم صغير طالما المفتاح مفعّل.</string>
+    <string name="help_battery_title">إذا توقف الاكتشاف</string>
+    <string name="help_battery_body">بعض الهواتف (Realme UI / ColorOS) توقف عمل التطبيقات في الخلفية. في إعدادات النظام لتطبيق PicClip: فعّل التشغيل التلقائي واجعل استهلاك البطارية "بدون تحسين".</string>
+    <string name="help_limits_title">حدود معروفة</string>
+    <string name="help_limits_body">أندرويد يسمح للتطبيقات بقراءة الحافظة فقط وهي على الشاشة، لذلك يسجل PicClip ما ينسخه بنفسه أو ما يكون في الحافظة أثناء فتح التطبيق. اللصق يعتمد على دعم التطبيق المستقبل للصق الصور.</string>
+
+    <string name="watcher_notification_title">PicClip يراقب لقطات الشاشة</string>
+    <string name="watcher_notification_text">لقطاتك الجديدة ستكون جاهزة للصق.</string>
+    <string name="copied_notification_title">تم نسخ لقطة الشاشة</string>
+    <string name="copied_notification_text">اضغط مطولًا في أي تطبيق واختر لصق.</string>
+</resources>

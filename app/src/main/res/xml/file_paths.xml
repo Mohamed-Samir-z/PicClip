@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serves files we own plus shared-storage media (screenshots) we were granted
+     read access to via the media permission. Required so other apps can resolve
+     clipboard content URIs when the user pastes. -->
+<paths>
+    <files-path name="files" path="." />
+    <cache-path name="cache" path="." />
+    <external-files-path name="external_files" path="." />
+    <external-path name="shared_media" path="Pictures/" />
+    <external-path name="shared_media_dcim" path="DCIM/" />
+</paths>
