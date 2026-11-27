@@ -19,6 +19,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -60,7 +61,7 @@ import java.io.File
 import java.text.DateFormat
 import java.util.Date
 
-private enum class Screen { Home, History, Settings, Help }
+private enum class Screen { Home, History, Settings, Help, About }
 
 @Composable
 fun PicClipRoot(
@@ -103,6 +104,12 @@ fun PicClipRoot(
                     icon = { Icon(Icons.Filled.Info, contentDescription = null) },
                     label = { Text(stringResource(R.string.tab_help)) }
                 )
+                NavigationBarItem(
+                    selected = screen == Screen.About,
+                    onClick = { screen = Screen.About },
+                    icon = { Icon(Icons.Filled.Person, contentDescription = null) },
+                    label = { Text(stringResource(R.string.tab_about)) }
+                )
             }
         }
     ) { padding ->
@@ -120,6 +127,7 @@ fun PicClipRoot(
                 Screen.History -> HistoryScreen(settings = settings, engine = engine)
                 Screen.Settings -> SettingsScreen(settings = settings)
                 Screen.Help -> HelpScreen()
+                Screen.About -> AboutScreen()
             }
         }
     }

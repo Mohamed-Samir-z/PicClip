@@ -62,4 +62,17 @@
     <string name="watcher_notification_text">لقطاتك الجديدة ستكون جاهزة للصق.</string>
     <string name="copied_notification_title">تم نسخ لقطة الشاشة</string>
     <string name="copied_notification_text">اضغط مطولًا في أي تطبيق واختر لصق.</string>
+
+    <string name="tab_about">حول التطبيق</string>
+    <string name="about_made_by">صُنع بواسطة الباشمهندس محمد سمير</string>
+    <string name="about_maker_role">مطوّر التطبيق</string>
+    <string name="about_version">الإصدار</string>
+    <string name="about_features_title">مميزات التطبيق</string>
+    <string name="about_f1">خد لقطة شاشة والصقها على طول في أي تطبيق</string>
+    <string name="about_f2">نسخ تلقائي للقطات الجديدة إلى الحافظة (باختيارك)</string>
+    <string name="about_f3">زرار في الإعدادات السريعة ينسخ آخر لقطة بضغطة</string>
+    <string name="about_f4">سجل محلي للصور والنصوص والروابط مع تثبيت وإعادة نسخ</string>
+    <string name="about_f5">عربي وإنجليزي بـRTL كامل، ومظهر فاتح وداكن</string>
+    <string name="about_f6">خصوصية كاملة: مفيش إذن إنترنت، كل حاجة على موبايلك</string>
+    <string name="about_tagline">الصق أي حاجة، في أي مكان.</string>
 </resources>

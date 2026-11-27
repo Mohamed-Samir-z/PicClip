@@ -62,4 +62,17 @@
     <string name="watcher_notification_text">New screenshots will be ready to paste.</string>
     <string name="copied_notification_title">Screenshot copied</string>
     <string name="copied_notification_text">Long-press in any app and choose Paste.</string>
+
+    <string name="tab_about">About</string>
+    <string name="about_made_by">Made by Eng. Mohamed Samir</string>
+    <string name="about_maker_role">App developer</string>
+    <string name="about_version">Version</string>
+    <string name="about_features_title">Features</string>
+    <string name="about_f1">Take a screenshot, paste it straight into any app</string>
+    <string name="about_f2">Auto-copy new screenshots to the clipboard (opt-in)</string>
+    <string name="about_f3">Quick Settings tile to copy the latest shot in one tap</string>
+    <string name="about_f4">Local history for images, text, and links with pin and search-free re-copy</string>
+    <string name="about_f5">Arabic and English with full RTL, light and dark themes</string>
+    <string name="about_f6">Full privacy: no internet permission, everything stays on your phone</string>
+    <string name="about_tagline">Paste anything, anywhere.</string>
 </resources>
