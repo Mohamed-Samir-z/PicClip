@@ -75,4 +75,21 @@
     <string name="about_f5">Arabic and English with full RTL, light and dark themes</string>
     <string name="about_f6">Full privacy: no internet permission, everything stays on your phone</string>
     <string name="about_tagline">Paste anything, anywhere.</string>
+
+    <string name="history_search_hint">Search history</string>
+    <string name="home_last_detection">Last screenshot detected: %1$s</string>
+    <string name="home_never_detected">No screenshot detected yet.</string>
+    <string name="settings_battery_button">Exclude PicClip from battery optimization</string>
+    <string name="settings_battery_explainer">Needed so detection keeps working in the background on Realme UI / ColorOS.</string>
+
+    <string name="onboarding_welcome_title">Welcome to PicClip</string>
+    <string name="onboarding_welcome_body">Take a screenshot as usual, then paste it directly into WhatsApp, Telegram, or any app. No gallery trip.</string>
+    <string name="onboarding_perms_title">Two permissions</string>
+    <string name="onboarding_perms_body">Photos access lets PicClip see new screenshots. Notifications keep the watcher alive. Nothing ever leaves your phone; the app has no internet permission.</string>
+    <string name="onboarding_perms_button">Grant permissions</string>
+    <string name="onboarding_battery_title">Keep detection alive</string>
+    <string name="onboarding_battery_body">Realme UI may stop background apps. Exclude PicClip from battery optimization so detection keeps working.</string>
+    <string name="onboarding_battery_button">Open battery settings</string>
+    <string name="onboarding_start">Start</string>
+    <string name="onboarding_next">Next</string>
 </resources>

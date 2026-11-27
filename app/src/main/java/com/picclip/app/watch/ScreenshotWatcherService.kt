@@ -124,6 +124,7 @@ class ScreenshotWatcherService : Service() {
 
         when (engine.copyImage(shot.file)) {
             is ClipboardEngine.CopyResult.Success -> {
+                settings.lastDetectionAt = System.currentTimeMillis()
                 scope.launch {
                     engine.recordCopied(
                         ClipEntry(

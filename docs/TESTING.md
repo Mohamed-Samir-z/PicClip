@@ -10,19 +10,20 @@ Rule of this project: a feature counts as tested only where it actually ran. "Co
 | ScreenshotHeuristics unit tests (8 cases: dir patterns, name patterns, freshness window, negatives) | GitHub Actions, `:app:testDebugUnitTest` | See CI badge/runs |
 | Debug APK builds | GitHub Actions, `:app:assembleDebug` | See CI runs |
 
-### On-device (Realme Note RMX3930, Android 16) — PENDING OWNER TEST
-The master brief's test cases, to be filled after the owner installs v0.1.0:
+### On-device (Realme Note RMX3930, Android 16) — REAL RESULTS
+v0.1.1 (signed release) installed 2026-11-27. First owner test session:
 
 | # | Case | Result | Notes |
 |---|---|---|---|
+| 0 | Install the APK | ✅ PASS (v0.1.1) | v0.1.0 FAILED: debuggable build rejected by Realme installer ("package appears to be invalid"); fixed in v0.1.1 by shipping a signed release build |
 | 1 | Copy text in PicClip, paste elsewhere | ☐ | |
 | 2 | Copy link, paste elsewhere | ☐ | |
-| 3 | Copy image to clipboard | ☐ | |
-| 4 | Paste image into WhatsApp | ☐ | |
-| 4b | Paste image into Telegram | ☐ | |
-| 5 | Take screenshot | ☐ | |
-| 6 | PicClip detects it | ☐ | |
-| 7 | It becomes the latest paste-able item | ☐ | |
+| 3 | Copy image to clipboard | ✅ PASS | implied by case 4b |
+| 4 | Paste image into WhatsApp | ❓ VERIFY | WhatsApp's paste chip ("لصق" pill above the keyboard, with the screenshot attached) appears as it always has for the owner; he reports the chip looks normal. Still needs an explicit confirmation that tapping it inserts the image into the chat |
+| 4b | Paste image into Telegram | ✅ PASS | "paste of the screenshot works perfectly in Telegram" (owner, 2026-11-27 12:55) |
+| 5 | Take screenshot | ✅ PASS | |
+| 6 | PicClip detects it | ✅ PASS | implied by 4b (clip contained the fresh screenshot) |
+| 7 | It becomes the latest paste-able item | ✅ PASS | implied by 4b |
 | 8 | Re-copy old item from history | ☐ | |
 | 9 | Delete history item | ☐ | |
 | 10 | Reboot phone → watcher restarts | ☐ | |

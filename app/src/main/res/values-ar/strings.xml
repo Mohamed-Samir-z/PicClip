@@ -75,4 +75,21 @@
     <string name="about_f5">عربي وإنجليزي بـRTL كامل، ومظهر فاتح وداكن</string>
     <string name="about_f6">خصوصية كاملة: مفيش إذن إنترنت، كل حاجة على موبايلك</string>
     <string name="about_tagline">الصق أي حاجة، في أي مكان.</string>
+
+    <string name="history_search_hint">ابحث في السجل</string>
+    <string name="home_last_detection">آخر لقطة اتكتشفت: %1$s</string>
+    <string name="home_never_detected">لم تُكتشف أي لقطة بعد.</string>
+    <string name="settings_battery_button">استثناء PicClip من تحسين البطارية</string>
+    <string name="settings_battery_explainer">مطلوب حتى يستمر الاكتشاف في الخلفية على Realme UI / ColorOS.</string>
+
+    <string name="onboarding_welcome_title">أهلًا بك في PicClip</string>
+    <string name="onboarding_welcome_body">خد لقطة شاشة بالطريقة المعتادة، وبعدها الصقها مباشرة في واتساب أو تليجرام أو أي تطبيق. من غير ما تفتح المعرض.</string>
+    <string name="onboarding_perms_title">إذنان فقط</string>
+    <string name="onboarding_perms_body">إذن الصور يسمح لـPicClip برؤية اللقطات الجديدة. الإشعارات تُبقي المراقبة شغالة. لا يغادر أي شيء هاتفك؛ التطبيق بدون إذن إنترنت أصلًا.</string>
+    <string name="onboarding_perms_button">امنح الأذونات</string>
+    <string name="onboarding_battery_title">حافظ على الاكتشاف شغالًا</string>
+    <string name="onboarding_battery_body">واجهة Realme قد توقف التطبيقات في الخلفية. استثنِ PicClip من تحسين البطارية حتى يستمر الاكتشاف.</string>
+    <string name="onboarding_battery_button">افتح إعدادات البطارية</string>
+    <string name="onboarding_start">ابدأ</string>
+    <string name="onboarding_next">التالي</string>
 </resources>

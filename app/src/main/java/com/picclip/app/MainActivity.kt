@@ -77,6 +77,18 @@ class MainActivity : ComponentActivity() {
             themeTick++
         }
 
+        var onboardingDone by remember { mutableStateOf(settings.onboardingDone) }
+        if (!onboardingDone) {
+            com.picclip.app.ui.OnboardingScreen(
+                onRequestPermissions = { permissionLauncher.launch(neededPermissions()) },
+                onFinish = {
+                    settings.onboardingDone = true
+                    onboardingDone = true
+                }
+            )
+            return@Surface
+        }
+
         PicClipRoot(
             settings = settings,
             engine = engine,

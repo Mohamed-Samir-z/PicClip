@@ -30,6 +30,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -242,6 +243,20 @@ private fun HomeScreen(
             Text(stringResource(R.string.home_copy_latest))
         }
 
+        val lastDetection = settings.lastDetectionAt
+        Text(
+            text = if (lastDetection > 0) {
+                stringResource(
+                    R.string.home_last_detection,
+                    DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT)
+                        .format(Date(lastDetection))
+                )
+            } else {
+                stringResource(R.string.home_never_detected)
+            },
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
         Text(
             stringResource(R.string.home_battery_hint),
             style = MaterialTheme.typography.bodySmall,
@@ -255,8 +270,13 @@ private fun HistoryScreen(settings: SettingsStore, engine: ClipboardEngine) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val dao = remember { ClipDatabase.get(context).clipDao() }
-    val entries by dao.observeEntries(settings.historyLimit)
+    val allEntries by dao.observeEntries(settings.historyLimit)
         .collectAsState(initial = emptyList())
+    var query by remember { mutableStateOf("") }
+    val entries = remember(allEntries, query) {
+        if (query.isBlank()) allEntries
+        else allEntries.filter { it.content.contains(query.trim(), ignoreCase = true) }
+    }
     var confirmClear by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize().padding(16.dp)) {
@@ -276,6 +296,16 @@ private fun HistoryScreen(settings: SettingsStore, engine: ClipboardEngine) {
             }
         }
         Spacer(Modifier.height(8.dp))
+        if (allEntries.isNotEmpty()) {
+            OutlinedTextField(
+                value = query,
+                onValueChange = { query = it },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+                placeholder = { Text(stringResource(R.string.history_search_hint)) }
+            )
+            Spacer(Modifier.height(8.dp))
+        }
 
         if (entries.isEmpty()) {
             Text(
@@ -456,6 +486,29 @@ private fun SettingsScreen(settings: SettingsStore) {
                             )
                         }
                     }
+                }
+            }
+        }
+
+        Card {
+            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(
+                    stringResource(R.string.settings_battery_explainer),
+                    style = MaterialTheme.typography.bodyMedium
+                )
+                OutlinedButton(
+                    onClick = {
+                        runCatching {
+                            context.startActivity(
+                                android.content.Intent(
+                                    android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS
+                                )
+                            )
+                        }
+                    },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(stringResource(R.string.settings_battery_button))
                 }
             }
         }

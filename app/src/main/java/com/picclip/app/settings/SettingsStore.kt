@@ -28,6 +28,15 @@ class SettingsStore(context: Context) {
         get() = prefs.getString(KEY_THEME, THEME_SYSTEM) ?: THEME_SYSTEM
         set(value) = prefs.edit().putString(KEY_THEME, value).apply()
 
+    var onboardingDone: Boolean
+        get() = prefs.getBoolean(KEY_ONBOARDING, false)
+        set(value) = prefs.edit().putBoolean(KEY_ONBOARDING, value).apply()
+
+    /** Epoch ms of the last screenshot the watcher detected and copied; 0 = never. */
+    var lastDetectionAt: Long
+        get() = prefs.getLong(KEY_LAST_DETECTION, 0L)
+        set(value) = prefs.edit().putLong(KEY_LAST_DETECTION, value).apply()
+
     /** Signature of the last clip we saw or set, to dedupe history inserts. */
     var lastClipSignature: String?
         get() = prefs.getString(KEY_LAST_CLIP_SIG, null)
@@ -50,5 +59,7 @@ class SettingsStore(context: Context) {
         private const val KEY_RETENTION_DAYS = "retention_days"
         private const val KEY_THEME = "theme_mode"
         private const val KEY_LAST_CLIP_SIG = "last_clip_signature"
+        private const val KEY_ONBOARDING = "onboarding_done"
+        private const val KEY_LAST_DETECTION = "last_detection_at"
     }
 }
