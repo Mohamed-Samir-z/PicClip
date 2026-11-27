@@ -51,3 +51,6 @@ PicClip تطبيق أندرويد يخلي نسخ الصور زي نسخ الن�
 
 ## Known overlap
 On the owner's device the stock keyboard already suggests the latest screenshot for pasting, even without PicClip. PicClip adds history, search and re-copy, plus support for keyboards without this. Tested on one device only.
+
+## Status
+Parked at v0.2.0 (2026-11-27). No further features planned. Verified on one device only (Realme, Android stock keyboard): screenshot detection and paste into Telegram and the stock keyboard panel. Not verified: WhatsApp insert, long-term battery survival, reboot, other devices and keyboards. Some third-party keyboards ignore image clips.
