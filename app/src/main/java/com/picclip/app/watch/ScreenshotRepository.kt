@@ -30,7 +30,7 @@ class ScreenshotRepository(private val resolver: ContentResolver) {
             MediaStore.Images.Media.RELATIVE_PATH
         )
 
-        val cursor: Cursor? = resolver.query(
+        val cursor = resolver.query(
             collection,
             projection,
             null,
