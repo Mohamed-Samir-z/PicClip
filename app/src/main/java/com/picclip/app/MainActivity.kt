@@ -86,7 +86,7 @@ class MainActivity : ComponentActivity() {
                     onboardingDone = true
                 }
             )
-            return@Surface
+            return
         }
 
         PicClipRoot(

@@ -18,3 +18,6 @@ Android 13+ auto-clears old clips. PicClip history is the durable copy; re-copy 
 
 ## Only some screenshots are detected
 Check PicClip has FULL photos access, not "selected photos" (Android 14+). PicClip warns in-app when this happens.
+
+## The screenshot is not in my keyboard app's clipboard panel
+Third-party keyboards record only what they choose to; many list text only. PicClip puts a standard image clip on the system clipboard (the stock keyboard panel and Telegram both read it). Use PicClip's History tab to re-copy images, or paste directly into the app.

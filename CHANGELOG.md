@@ -35,3 +35,4 @@ First test build. Goal: prove the core loop (screenshot → clipboard → paste)
 ### Device test results (Realme RMX3930, Android 16)
 - v0.1.1 installs cleanly; screenshot detection + auto-copy + Telegram paste confirmed working by the owner.
 - WhatsApp: paste chip appears with the screenshot attached; explicit insert confirmation pending.
+- Device finding: some third-party keyboards (e.g. a gold Arabic keyboard app) show only text in their clipboard panel; the stock keyboard shows PicClip images. Keyboard limitation, documented in docs/TESTING.md and TROUBLESHOOTING.md.

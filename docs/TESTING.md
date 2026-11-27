@@ -24,6 +24,8 @@ v0.1.1 (signed release) installed 2026-11-27. First owner test session:
 | 5 | Take screenshot | ✅ PASS | |
 | 6 | PicClip detects it | ✅ PASS | implied by 4b (clip contained the fresh screenshot) |
 | 7 | It becomes the latest paste-able item | ✅ PASS | implied by 4b |
+| 7b | Stock keyboard clipboard panel shows the copied screenshot | ✅ PASS | owner screenshot 2026-11-27 12:57: screenshots copied by PicClip appear as image items in the stock keyboard's clipboard panel |
+| 7c | Third-party gold Arabic keyboard clipboard tab | ⚠️ LIMITATION (not PicClip) | that keyboard's "الحافظة" tab lists text only and ignores image clips. The clip itself is correct (stock keyboard and Telegram read it). PicClip history screen remains the place to re-copy images |
 | 8 | Re-copy old item from history | ☐ | |
 | 9 | Delete history item | ☐ | |
 | 10 | Reboot phone → watcher restarts | ☐ | |
