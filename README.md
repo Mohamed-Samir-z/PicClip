@@ -4,6 +4,8 @@
 
 Take a screenshot. Walk into any app. Paste. No gallery trip, no attachment picker.
 
+<!-- TODO: add screenshot -->
+
 ## The problem
 On a computer you copy anything and Ctrl+V it anywhere. On phones, re-using a fresh screenshot means: open gallery → find it → share/attach → pick the app. PicClip makes phone copy-paste feel like the desktop again, within what Android actually allows.
 
